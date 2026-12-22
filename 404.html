@@ -2,6 +2,10 @@
 <html lang="en">
 <head>
   <meta charset="UTF-8">
+  <!-- GitHub Pages shows this page at whatever address was mistyped, so relative
+       links need a fixed starting folder: the project folder today, or the top
+       of the site once the show's own domain is connected. Keep this first. -->
+  <script>document.write('<base href="' + (location.pathname.indexOf('/car-club-website/') === 0 ? '/car-club-website/' : '/') + '">');</script>
   <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
   <meta name="robots" content="noindex">
   <meta name="description" content="That page couldn't be found. Find Country Car Show event details, photos, sponsors, and contact info from the home page.">
@@ -30,6 +34,8 @@
 <body>
 
 <a class="skip-link" href="#main">Skip to main content</a>
+<!-- The starting folder set above also moves "#main", so point it back here. -->
+<script>document.querySelector('.skip-link').href = location.pathname + location.search + '#main';</script>
 
 <!-- ============================================================== -->
 <!-- HEADER — sticky: brand + phone + primary navigation            -->
