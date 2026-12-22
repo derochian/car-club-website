@@ -87,8 +87,12 @@ If the Country Car Show Chairman changes, replace these values **everywhere they
 | Find | Replace with |
 |---|---|
 | `John Lundgren` | new chairman's name |
+| `Call John:` | `Call ` + new first name + `:` |
+| `John will follow up` | new first name + ` will follow up` |
 | `johnlundgren54@hotmail.com` | new email |
 | `604-309-8368` | new phone |
+
+Then search each page for `John` to catch anything left. Make the same replacements in **LAYOUT.md**, whose copy-paste blocks carry the same contact details.
 
 ### Update a sponsor
 
