@@ -296,7 +296,7 @@ those IDs. Inputs are ≥19px so iOS Safari won't zoom on focus — don't shrink
    - `print-qr.html`, `404.html`, `thank-you.html` → none (not in nav)
 4. **Change only the `<title>` and `<meta description>`** in the head block;
    leave fonts, favicon, theme-color, and OG tags identical across pages.
-5. **Keep markup clean and well-commented** — the maintainer (Richard) edits in
+5. **Keep markup clean and well-commented** — the maintainer edits in
    FrontPage 2003. No fancy tooling, no inline styles, no `<script>` per page
    beyond the shared `script.js` include.
 6. **One `.btn-primary` per view.** Red is reserved for the single main action.

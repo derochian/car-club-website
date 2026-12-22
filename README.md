@@ -4,7 +4,7 @@ This is the website for the **Country Car Show**, hosted each spring in Aldergro
 
 - **Live site:** https://derochian.github.io/car-club-website/
 - **Source code:** https://github.com/derochian/car-club-website
-- **Future address:** countrycarshow.ca (the QR code already points here; the domain just needs to be pointed at the site — Terry handles that)
+- **Future address:** countrycarshow.ca (the QR code already points here; the domain just needs to be pointed at the site — the domain owner handles that)
 
 There are no build tools. The site is plain HTML/CSS/JS, served as-is by GitHub Pages. Every page shares one stylesheet and one script.
 
