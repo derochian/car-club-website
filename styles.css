@@ -94,8 +94,9 @@
   --radius:        4px;
 
   /* Used by anchor scrolling so headings don't hide under the sticky header.
-     Mobile (stacked header) is taller; the desktop breakpoint shrinks it. */
-  --header-offset: 132px;
+     Covers the tallest stacked phone header (about 244px at 320px wide); the
+     tablet and desktop breakpoints shrink it. */
+  --header-offset: 248px;
 }
 
 
@@ -957,6 +958,10 @@ a:focus-visible {
 /*     extremes.                                                             */
 /* ======================================================================== */
 @media (min-width: 48em) {
+  :root {
+    --header-offset: 190px; /* brand + phone band: about 181px tall here */
+  }
+
   .meeting-info {
     padding: var(--space-lg);
   }
