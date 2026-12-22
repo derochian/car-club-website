@@ -159,7 +159,9 @@
         if (!ok && !firstInvalid) firstInvalid = field;
       });
       if (firstInvalid) {
-        firstInvalid.focus();
+        // Centre the field so the sticky header does not cover its label.
+        firstInvalid.focus({ preventScroll: true });
+        firstInvalid.scrollIntoView({ block: "center" });
         return;
       }
 

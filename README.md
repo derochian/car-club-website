@@ -4,7 +4,7 @@ This is the website for the **Country Car Show**, hosted each spring in Aldergro
 
 - **Live site:** https://derochian.github.io/car-club-website/
 - **Source code:** https://github.com/derochian/car-club-website
-- **Future address:** countrycarshow.ca (the QR code already points here; the domain just needs to be pointed at the site — Terry handles that)
+- **Future address:** countrycarshow.ca (the QR code already points here; the domain just needs to be pointed at the site — the domain owner handles that)
 
 There are no build tools. The site is plain HTML/CSS/JS, served as-is by GitHub Pages. Every page shares one stylesheet and one script.
 
@@ -59,17 +59,26 @@ Open any `.html` file in **FrontPage 2003** (or any editor — Notepad works too
 
 ### Update the event date / prices for next year
 
-The show date and prices appear on a few pages. Use **Find & Replace** (Edit menu → Replace, or Ctrl+H) **in each page that mentions them** — mainly `index.html` and `event-2026.html`:
+First **copy `event-2026.html` to `event-2027.html`**, so the old show page is not overwritten, and update the "2026 Show" / "Pre-Register" menu links on **every** page to point at the new file.
+
+The show date is in the header of **every** page, and the prices are on the show page. Use **Find & Replace** (Edit menu → Replace, or Ctrl+H) in **every `.html` page** except the old `event-2026.html`. Work in the HTML (code) view, because some of these are in the page's code, and go down the table **in this order** (longer wording first):
 
 | Find | Replace with |
 |---|---|
 | `12th Annual` | `13th Annual` (next year's count) |
 | `Sunday, April 26, 2026` | the new full date |
+| `Sunday April 26, 2026` (no comma after Sunday) | the new full date |
 | `April 26, 2026` | shortened form of the new date |
+| `Sunday, April 26.` | the new day and date, without the year |
+| `Sunday April 26` (page title and link previews) | the new day and date, without the year |
+| `April 1, 2026` | the date online pre-registration opens |
 | `$20 online` | new online price |
+| `<strong>$20</strong>` | `<strong>` + new online price + `</strong>` |
 | `$25 at the gate` | new gate price |
+| `saves you $5` | the new difference between the two prices |
+| `Country Car Show 2026` | `Country Car Show 2027` |
 
-When you create next year's show page, the cleanest approach is to **copy `event-2026.html` to `event-2027.html`**, update the contents, and then update the "2026 Show" / "Pre-Register" menu links on **every** page to point at the new file.
+Then search each page for `2026` and `April` and check what is left. Leave mentions of past shows, such as "2026 Winners", as they are. The copy-paste blocks in **LAYOUT.md** carry the same date and link-preview title, so update them too.
 
 ### Update the contact person
 
@@ -78,12 +87,16 @@ If the Country Car Show Chairman changes, replace these values **everywhere they
 | Find | Replace with |
 |---|---|
 | `John Lundgren` | new chairman's name |
+| `Call John:` | `Call ` + new first name + `:` |
+| `John will follow up` | new first name + ` will follow up` |
 | `johnlundgren54@hotmail.com` | new email |
 | `604-309-8368` | new phone |
 
+Then search each page for `John` to catch anything left. Make the same replacements in **LAYOUT.md**, whose copy-paste blocks carry the same contact details.
+
 ### Update a sponsor
 
-Sponsors live on **`sponsors.html`**. Each sponsor is one `<li class="sponsor">` block containing a logo image, the name, and a "Visit website" link. Comments in that file explain how to (a) swap a placeholder logo for a real one and (b) set the sponsor's real website address. Note: `&amp;` is the way to write an ampersand (`&`) inside HTML.
+Sponsors live on **`sponsors.html`**. Each sponsor is one `<li class="sponsor">` block containing a logo image, the name, and a "Visit website" link. Comments in that file explain how to (a) swap a placeholder logo for a real one and (b) set the sponsor's real website address. The "Visit website" link is hidden inside a comment until that address is filled in. Note: `&amp;` is the way to write an ampersand (`&`) inside HTML.
 
 ---
 

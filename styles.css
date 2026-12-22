@@ -94,8 +94,9 @@
   --radius:        4px;
 
   /* Used by anchor scrolling so headings don't hide under the sticky header.
-     Mobile (stacked header) is taller; the desktop breakpoint shrinks it. */
-  --header-offset: 132px;
+     Covers the tallest stacked phone header (about 244px at 320px wide); the
+     tablet and desktop breakpoints shrink it. */
+  --header-offset: 248px;
 }
 
 
@@ -452,6 +453,13 @@ a:focus-visible {
 }
 .js-nav .site-header.nav-open .site-nav {
   display: block;
+}
+/* The open menu can be taller than a small or sideways phone. The header is
+   sticky, so let it scroll by itself or the last links can't be reached. */
+.js-nav .site-header.nav-open {
+  max-height: 100vh;
+  max-height: 100dvh;
+  overflow-y: auto;
 }
 
 
@@ -950,6 +958,10 @@ a:focus-visible {
 /*     extremes.                                                             */
 /* ======================================================================== */
 @media (min-width: 48em) {
+  :root {
+    --header-offset: 190px; /* brand + phone band: about 181px tall here */
+  }
+
   .meeting-info {
     padding: var(--space-lg);
   }
@@ -1016,6 +1028,10 @@ a:focus-visible {
   .js-nav .site-nav,
   .js-nav .site-header.nav-open .site-nav {
     display: block;
+  }
+  .js-nav .site-header.nav-open {
+    max-height: none;
+    overflow: visible;
   }
   .site-nav ul {
     flex-direction: row;
@@ -1090,7 +1106,6 @@ a:focus-visible {
   .site-header,
   .site-nav,
   .nav-toggle,
-  .hero,
   #register,
   #gallery,
   .site-footer { display: none; }

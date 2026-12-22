@@ -281,6 +281,10 @@ those IDs. Inputs are ≥19px so iOS Safari won't zoom on focus — don't shrink
    page truly needs new shared styling, ask the layout owner so it lives in one
    place and stays mobile-first. Page-specific one-offs are a smell — flag them.
 2. **Use RELATIVE links** everywhere (`gallery.html`, not `/gallery.html`).
+   `404.html` also has two small inline scripts (an exception to rule 5): GitHub
+   Pages shows it at any mistyped address, so they set the folder its relative
+   links start from. Keep them if you re-paste the head or header block there,
+   and update `/car-club-website/` in them if the repository is renamed.
 3. **Set the active nav item.** On each page, add `aria-current="page"` to the
    ONE matching nav link. Per page:
    - `index.html` → `<a href="index.html" aria-current="page">Home</a>`
@@ -292,7 +296,7 @@ those IDs. Inputs are ≥19px so iOS Safari won't zoom on focus — don't shrink
    - `print-qr.html`, `404.html`, `thank-you.html` → none (not in nav)
 4. **Change only the `<title>` and `<meta description>`** in the head block;
    leave fonts, favicon, theme-color, and OG tags identical across pages.
-5. **Keep markup clean and well-commented** — the maintainer (Richard) edits in
+5. **Keep markup clean and well-commented** — the maintainer edits in
    FrontPage 2003. No fancy tooling, no inline styles, no `<script>` per page
    beyond the shared `script.js` include.
 6. **One `.btn-primary` per view.** Red is reserved for the single main action.
