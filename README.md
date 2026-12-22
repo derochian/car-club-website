@@ -83,7 +83,7 @@ If the Country Car Show Chairman changes, replace these values **everywhere they
 
 ### Update a sponsor
 
-Sponsors live on **`sponsors.html`**. Each sponsor is one `<li class="sponsor">` block containing a logo image, the name, and a "Visit website" link. Comments in that file explain how to (a) swap a placeholder logo for a real one and (b) set the sponsor's real website address. Note: `&amp;` is the way to write an ampersand (`&`) inside HTML.
+Sponsors live on **`sponsors.html`**. Each sponsor is one `<li class="sponsor">` block containing a logo image, the name, and a "Visit website" link. Comments in that file explain how to (a) swap a placeholder logo for a real one and (b) set the sponsor's real website address. The "Visit website" link is hidden inside a comment until that address is filled in. Note: `&amp;` is the way to write an ampersand (`&`) inside HTML.
 
 ---
 
