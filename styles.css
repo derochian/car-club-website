@@ -1106,7 +1106,6 @@ a:focus-visible {
   .site-header,
   .site-nav,
   .nav-toggle,
-  .hero,
   #register,
   #gallery,
   .site-footer { display: none; }
